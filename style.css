@@ -1,5 +1,7 @@
 @charset "UTF-8";
 @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bad+Script&family=Federant&family=Indie+Flower&family=Sedgwick+Ave+Display&family=Shantell+Sans:ital,wght@0,300..800;1,300..800&family=Story+Script&display=swap');
+
 
 body {
     font-family: Arial, sans-serif;
@@ -66,7 +68,7 @@ hgroup.titulos h1{
 }
 hgroup.titulos{
     text-align: center;
-    font-family: 'Playfair Display', serif;
+    font-family: 'Shantell Sans', serif;
     color: #c9828b;
 }
 hgroup.titulos h3{
@@ -408,4 +410,118 @@ div.contatos{
 div.contatos:hover{
      transform: translateY(-6px);
     box-shadow: 0 5px 15px rgba(92, 69, 64, 0.12);
+}
+
+
+/* RESPONSIVIDADE */
+
+/* Tablets */
+@media (max-width: 900px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        gap: 18px;
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 0;
+        margin: 0;
+    }
+
+    div.produto {
+        width: 40%;
+    }
+
+    div.destaques,
+    div.momentos {
+        flex-wrap: wrap;
+    }
+
+    div.localizacao {
+        flex-direction: column;
+    }
+
+    div.localizacao_texto {
+        width: 100%;
+    }
+
+    div.extras {
+        flex-wrap: wrap;
+    }
+
+    div.extras div {
+        width: 100%;
+    }
+}
+
+/*organizaçao em outros dispositivos*/
+/*pesquisei para saber como tinha que ser feito*/
+@media (max-width: 600px) {
+
+    header {
+        border-radius: 15px;
+    }
+
+    div.logo h1 {
+        font-size: 27px;
+    }
+
+    nav ul {
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    article#conteudo {
+        width: 94%;
+    }
+
+    div.produto {
+        width: 100%;
+    }
+
+    div.destaques, div.momentos {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    div.categoria {
+        width: 96%;
+        overflow-x: auto;
+    }
+
+    table {
+        min-width: 450px;
+    }
+
+    div.video iframe {
+        width: 100%;
+        height: 220px;
+    }
+
+    div.logo_foto img {
+        height: auto;
+    }
+
+    span.texto, span.texto_pedidos, span.texto_final {
+        font-size: 15px;
+        padding: 12px;
+    }
+
+    div.frases {
+        flex-direction: column;
+    }
+
+    div.localizacao {
+        padding: 15px;
+    }
+
+    div.localizacao_mapa {
+        height: 280px;
+    }
 }
